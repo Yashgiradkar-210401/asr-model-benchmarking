@@ -1,0 +1,22 @@
+[
+  {
+    "model": "Faster-Whisper (INT8)",
+    "condition": "clean",
+    "wer_pct": 100.0,
+    "avg_rtf": 0.941,
+    "avg_inference_sec": 2.822,
+    "peak_memory_mb": 615.2,
+    "memory_delta_mb": 19.1,
+    "n_samples": 3
+  },
+  {
+    "model": "Faster-Whisper (INT8)",
+    "condition": "noisy_10.0dB",
+    "wer_pct": 100.0,
+    "avg_rtf": 1.232,
+    "avg_inference_sec": 3.697,
+    "peak_memory_mb": 615.3,
+    "memory_delta_mb": 0.1,
+    "n_samples": 3
+  }
+]
